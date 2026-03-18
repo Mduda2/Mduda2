@@ -1,7 +1,7 @@
 
 <a href="https://git.io/typing-svg">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&color=9e24bf&width=435&lines=Eduarda+Barbosa;Quality+Assurance;" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&color=40d6d1&width=435&lines=Eduarda+Barbosa;Quality+Assurance;" alt="Typing SVG" />
 </a>
 
 🧪 Quality Assurance | Estudante de Análise e Desenvolvimento de Sistemas
