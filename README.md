@@ -1,8 +1,44 @@
-#👩🏻‍💻 Maria Eduarda
 
-**`Analista QA/Testes`**
+<a href="https://git.io/typing-svg">
 
-Me chamo Maria Eduarda, tenho 23 anos e sou natural de Fortaleza/CE. Concluí o ensino médio no IFCE, com o curso técnico em Telecomunicações. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Estácio. Sou entusiasta do mundo tech e me encontro em transição de correira para a aréa de QA. Todos os meus projetos estarão sendo compartilhados aqui :)".
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&color=9e24bf&width=435&lines=Eduarda+Barbosa;Quality+Assurance;" alt="Typing SVG" />
+</a>
+
+🧪 Quality Assurance | Estudante de Análise e Desenvolvimento de Sistemas
+
+Sou Analista de Suporte em transição para a área de QA. Com experiência básica em testes manuais, funcionais, exploratórios e automação. 
+
+
+Certificada ISTQB (CTFL) e estudante de Análise e Desenvolvimento de Sistemas, foco na escrita de cenários em Gherkin e na validação de APIs para assegurar entregas estáveis e eficientes, unindo a visão técnica de desenvolvimento ao rigor da garantia de qualidade."
+
+📍Ceará - br |
+
+📜 Certificação: **ISTQB® Certified Tester Foundation Level (CTFL)**
+
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🙋🏽‍♀️ Sobre Mim
+
+* 🎓 Cursando **Análise e Desenvolvimento de Sistemas**.
+* 🔍 Experiência básica com testes de UI, garantindo a melhor experiência para o usuário.
+* 🤖 Em constante evolução em pipelines de CI/CD e automação de testes, testes manuais e documentação
+
+---
+
+### 🛠️  Competências Técnicas
+
+| Categoria | Ferramentas e Tecnologias |
+| :--- | :--- |
+| **Testes & Qualidade** | Manuais, Funcionais, Exploratórios |
+| **Automação** | Cypress |
+| **APIs** | Postman |
+| **Acessibilidade & Performance	Lighthouse** | DevTools (Chrome)|
+| **Metodologias** | Casos de Teste e Planos de Teste |
+| **Ferramentas & Gestão** | Git, Notion |
+
+---
+🔗 Contato
+
+💼 LinkedIn: [linkedin.com/in/Eduarda-Barbosa](https://www.linkedin.com/in/maria-eduarda-barbosa-1a21a31bb/)           
+
+
