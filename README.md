@@ -9,7 +9,7 @@
 Sou Analista de Suporte em transição para a área de QA. Com experiência básica em testes manuais, funcionais, exploratórios e iniciando em automação. 
 
 
-Certificada ISTQB (CTFL) e estudante de Análise e Desenvolvimento de Sistemas, foco na escrita de cenários e na validação de APIs para assegurar entregas estáveis e eficientes, unindo a visão técnica de desenvolvimento ao rigor da garantia de qualidade."
+Certificada ISTQB (CTFL) e estudante de Análise e Desenvolvimento de Sistemas, foco na escrita de cenários e na validação de APIs para assegurar entregas estáveis e eficientes, unindo a visão técnica de desenvolvimento ao rigor da garantia de qualidade.
 
 📍Ceará - br |
 
